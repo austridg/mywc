@@ -1,0 +1,12 @@
+== 12/20/2026 ==
+- Learned golang structure
+- golang flag, os, and fmt packages
+- started learning error handling
+- need to complete step 1 of challenge to return the bytes of the file if -c is used for the specified file
+
+== 12/20/2026 ==
+- successfully completed step 1 of challenge
+- learned os and io packages (not much just what I needed)
+- used printf to have good formatting for cli
+- used for loop for getting info of several differnt files
+- need to fix error handling when trying to get bytes of a nonexisting file (right now it prints the bytes as 0 if it doesn't exist still, needs to terminate process)

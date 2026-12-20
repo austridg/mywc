@@ -1,0 +1,21 @@
+Hello.
+
+This is a random text file.
+
+There's nothing of importance in this file whatsoever.
+
+With that being said here's some things I like about winter:
+- The cold
+- Christmas
+- Baggy clothing
+- Gets darker earlier
+- Sleeping
+- Hot showers
+- Seeing family
+- The vibe
+
+Thanks for reading.
+If you would like more, too bad, I've finished writing this file for my test project. So I won't be adding more.
+
+Farewell.
+- Austin Ridge (Solbyte)
