@@ -9,4 +9,4 @@
 - learned os and io packages (not much just what I needed)
 - used printf to have good formatting for cli
 - used for loop for getting info of several differnt files
-- need to fix error handling when trying to get bytes of a nonexisting file (right now it prints the bytes as 0 if it doesn't exist still, needs to terminate process)
+- next is step 2 of challenge
